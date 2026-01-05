@@ -1,0 +1,14 @@
+def top_student(students):
+    return max(
+        students,
+        key=lambda student: sum(student["grades"]) / len(student["grades"])
+    )
+
+if __name__ == "__main__":
+    students = [
+        {"name": "Alice", "grades": [85, 90, 78]},
+        {"name": "Bob", "grades": [92, 88, 95]},
+        {"name": "Charlie", "grades": [76, 82, 80]}
+    ]
+
+    print(top_student(students))
